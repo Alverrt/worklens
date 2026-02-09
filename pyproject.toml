@@ -1,0 +1,14 @@
+[project]
+name = "worklens"
+version = "0.1.0"
+description = "Lightweight background service that logs work activity using Cloud VLMs."
+requires-python = ">=3.12"
+dependencies = [
+    "mss",
+    "Pillow",
+    "openai",
+    "python-dotenv",
+    "aiofiles",
+    "pyobjc-framework-Quartz",
+    "rich",
+]
